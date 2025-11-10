@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", (req, res) => {
-  res.send("Hola Mundo desde Render!");
+  res.send("Hello world Render!");
 });
 
 // Render usa PORT del entorno
